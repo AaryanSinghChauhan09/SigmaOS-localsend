@@ -10,7 +10,7 @@
 
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeMap;
-use std::path::{Path, PathBuf};
+use std::path::PathBuf;
 
 /// Protocol version implemented by this crate.
 pub const PROTOCOL_VERSION: u8 = 1;
