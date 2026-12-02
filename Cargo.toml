@@ -1,0 +1,15 @@
+[package]
+name = "sigmaos_localsend"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Local file-transfer protocol: discovery beacons, file announcements, chunked transfer planning, and integrity verification for SigmaOS"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-localsend"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "1"

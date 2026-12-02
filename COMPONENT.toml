@@ -1,0 +1,25 @@
+# ---
+# schema: .sigmaos-component JSON schema
+# ---
+
+[component]
+name = "sigmaos-localsend"
+kind = "service"
+version = "0.1.0"
+format = "cargo"
+id = "sigmaos-localsend"
+license = "GPL-3.0-or-later"
+description = "Local file-transfer protocol: discovery beacons, file announcements, chunked transfer planning, and integrity verification for SigmaOS"
+
+[component.metadata]
+category = "file-transfer"
+branch = "main"
+docs = "github-wiki"
+
+[contract]
+provides = ["localsend-protocol", "file-transfer"]
+depends_on = []
+
+[maturity]
+status = "Beta"
+test_evidence = "unit tests in src/lib.rs"
