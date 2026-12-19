@@ -1,6 +1,6 @@
 ---
 name: sigmaos-localsend-maintenance
-description: Maintain SigmaOS-localsend (file-transfer): Local file-transfer protocol: discovery beacons, file announcements, chunked transfer planning, and integrity verification for SigmaOS
+description: "Maintain SigmaOS-localsend (file-transfer): Local file-transfer protocol: discovery beacons, file announcements, chunked transfer planning, and integrity verification for SigmaOS"
 ---
 
 # SigmaOS-localsend Maintenance & Parity Skill
