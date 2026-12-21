@@ -4,7 +4,7 @@ Local file-transfer protocol: discovery beacons, file announcements, chunked tra
 
 ## Overview
 
-`SigmaOS-localsend` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-localsend` — Local file-transfer protocol: discovery beacons, file announcements, chunked transfer planning, and integrity verification for SigmaOS. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
