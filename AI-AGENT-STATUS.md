@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-localsend
 - **Description:** Local file-transfer protocol: discovery beacons, file announcements, chunked transfer planning, and integrity verification for SigmaOS
-- **Implementation:** Rust crate — 2 source file(s), ~512 LOC
+- **Implementation:** Rust — 2 source file(s), ~512 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Beta
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs(readme): document real surface honestly (2026-12-21)
