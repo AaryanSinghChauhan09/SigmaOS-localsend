@@ -6,7 +6,7 @@ Local file-transfer protocol: discovery beacons, file announcements, chunked tra
 
 SigmaOS-localsend is a SigmaOS component. **Kind:** service · **Category:** file-transfer
 
-**Provides:** `localsend-protocol` `file-transfer`
+**Provides:** `localsend-protocol`, `file-transfer`
 
 **Depends on:** (none)
 
