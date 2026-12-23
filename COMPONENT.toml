@@ -8,6 +8,7 @@ kind = "service"
 version = "0.1.0"
 format = "cargo"
 id = "sigmaos-localsend"
+language = "rust"
 license = "GPL-3.0-or-later"
 description = "Local file-transfer protocol: discovery beacons, file announcements, chunked transfer planning, and integrity verification for SigmaOS"
 
